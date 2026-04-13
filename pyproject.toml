@@ -1,0 +1,39 @@
+    # pyproject.toml
+    [build-system]
+    requires = ["setuptools>=61.0"]
+    build-backend = "setuptools.build_meta"
+
+    [project]
+    name = "HolidayCal"
+    version = "0.1.0"
+    description = "A Python script that extracts Holiday information from Google Sheets documents and updates a calendar with all the appropriate holidays for all the geographical areas of interest."
+    readme = "README.md" # Optional: if you have a README file
+    requires-python = ">=3.7"
+    license = { file = "LICENSE" } # Optional: if you have a LICENSE file
+    authors = [
+      { name = "Philip Chu", email = "phchu@redhat.com" },
+    ]
+    keywords = ["ETL", "python"]
+    classifiers = [
+        "Programming Language :: Python :: 3",
+        "License :: OSI Approved :: MIT License",
+        "Operating System :: OS Independent",
+    ]
+
+    [project.urls]
+    "Homepage" = "https://github.com/DragonHero1157/HolidayCal"
+    "Bug Tracker" = "https://github.com/DragonHero1157/HolidayCal/issues"
+
+    [tool.setuptools.packages]
+    find = {} # Automatically discover packages in the current directory
+
+    [tool.pytest.ini_options]
+    minversion = "8.0"
+    addopts = "-s -rA"
+    testpaths = [
+        "Tests",
+    ]
+    markers = [
+        "ui: Marker for UI tests",
+        "api: Marker for API tests",
+    ]

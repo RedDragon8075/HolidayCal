@@ -1,0 +1,24 @@
+{
+  "FieldNames": ["Calendar", "Name", "Date", "Day of Week"],
+  "Entities": {
+    "APAC": {
+      "DocTitle": "PChu APAC Company Holiday Schedules",
+      "Countries": {
+        "India": ["Bengaluru", "National"]
+      }
+    },
+    "EMEA": {
+      "DocTitle": "PChu EMEA Company Holiday Schedules",
+      "Countries": {
+        "Czechia": null
+      }
+    },
+    "NA": {
+      "DocTitle": "PChu NA Company Holiday Schedules",
+      "Countries": {
+        "Canada": ["Manitoba", "National"],
+        "United States": null
+      }
+    }
+  }
+}
